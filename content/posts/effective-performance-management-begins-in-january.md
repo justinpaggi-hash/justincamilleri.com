@@ -1,8 +1,3 @@
-cover:
-    image: "/images/performance-management-january.png"
-    alt: "Effective Performance Management Begins in January"
-    hiddenInSingle: true
-    hiddenInList: true
 ---
 title: "Effective Performance Management Begins in January"
 date: 2026-12-29
@@ -68,3 +63,9 @@ As a new year approaches, managers have an opportunity to reconsider how perform
 Rather than waiting until December to establish whether employees have performed as expected, January should be used to establish the conditions under which they can succeed.
 
 Performance is not improved simply by appraising it. It is improved through planning, execution, continuous monitoring and the willingness to revisit the plan when circumstances change.
+---
+cover:
+    image: "/images/performance-management-january.png"
+    alt: "Effective Performance Management Begins in January"
+    hiddenInSingle: true
+    hiddenInList: true
