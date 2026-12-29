@@ -1,3 +1,8 @@
+cover:
+    image: "/images/performance-management-january.png"
+    alt: "Effective Performance Management Begins in January"
+    hiddenInSingle: true
+    hiddenInList: true
 ---
 title: "Effective Performance Management Begins in January"
 date: 2026-12-29
