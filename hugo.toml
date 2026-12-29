@@ -1,5 +1,5 @@
 baseURL = "https://justincamilleri.com/"
-languageCode = "en"
+locale = "en"
 title = "Justin John Camilleri"
 theme = "PaperMod"
 
