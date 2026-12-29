@@ -3,6 +3,11 @@ title: "Effective Performance Management Begins in January"
 date: 2026-12-29
 draft: false
 summary: "Effective performance management begins with clear objectives, continuous feedback and the willingness to revisit plans throughout the year, rather than relying solely on annual performance appraisals."
+cover:
+    image: "/images/performance-management-january.png"
+    alt: "Effective Performance Management Begins in January"
+    hiddenInSingle: true
+    hiddenInList: true
 ---
 In many organisations, the weeks preceding Christmas are associated with annual performance appraisals. While these meetings provide an opportunity to recognise achievements and discuss areas for improvement, they can also become a source of unnecessary stress for both employees and managers.
 
@@ -63,9 +68,3 @@ As a new year approaches, managers have an opportunity to reconsider how perform
 Rather than waiting until December to establish whether employees have performed as expected, January should be used to establish the conditions under which they can succeed.
 
 Performance is not improved simply by appraising it. It is improved through planning, execution, continuous monitoring and the willingness to revisit the plan when circumstances change.
----
-cover:
-    image: "/images/performance-management-january.png"
-    alt: "Effective Performance Management Begins in January"
-    hiddenInSingle: true
-    hiddenInList: true
